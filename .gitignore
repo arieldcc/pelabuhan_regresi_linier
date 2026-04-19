@@ -1,0 +1,6 @@
+.DS_Store
+~$*
+laravel-app/.env
+laravel-app/vendor/
+laravel-app/node_modules/
+laravel-app/.phpunit.result.cache
